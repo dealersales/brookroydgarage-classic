@@ -11,7 +11,7 @@
             >
                 Browse Vehicles
             </a>
-            <p class="mt-4 text-sm text-gray-200">Rated 4.9/5 from 95 Google reviews</p>
+            <p class="mt-4 text-sm text-gray-200">Rated 4.8/5 from 95 Google reviews</p>
             
         </div>
     </div>
