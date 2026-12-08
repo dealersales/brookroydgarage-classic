@@ -1,0 +1,438 @@
+/* Green & Black Theme - Brookroyd Garage */
+
+:root {
+    --accent: #217b35;      /* primary green */
+    --accent-dark: #1a632c; /* darker green on hover */
+    --accent-deep: #11391b; /* deepest green/shadow */
+    --accent-light: #2f9e49;/* lighter green */
+    --accent-soft: #e8f5ec; /* soft green tint */
+}
+
+/* Body - white background */
+body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+/* Header - black background with green border */
+body header,
+html body header {
+    background-color: #000000 !important;
+    border-color: var(--accent) !important;
+}
+
+/* Navigation links - white with green hover */
+nav a,
+header nav a,
+header nav a.text-gray-700,
+header nav a[class*="text-gray"] {
+    color: #ffffff !important;
+}
+nav a:hover,
+header nav a:hover {
+    color: var(--accent-light, #3ba856) !important;
+}
+
+/* Header specific text colors - white */
+header .text-gray-900,
+header .text-gray-800,
+header .text-gray-700,
+header .text-gray-600,
+header .text-gray-500,
+header [class*="text-gray"] {
+    color: #ffffff !important;
+}
+
+/* Mobile menu button and hamburger icon */
+header button.text-gray-700,
+header button svg,
+header .text-gray-700 svg {
+    color: #ffffff !important;
+}
+
+/* Header action buttons - green styling, not white buttons */
+header button:not(.bg-white),
+header .bg-black {
+    background-color: var(--accent) !important;
+    color: #ffffff !important;
+}
+
+/* Primary buttons - green with white text */
+.bg-black.text-white:not(.hover\:bg-gray-800) {
+    background-color: var(--accent) !important;
+    color: #ffffff !important;
+}
+.bg-black.text-white:not(.hover\:bg-gray-800):hover {
+    background-color: var(--accent-dark) !important;
+}
+.hover\:bg-gray-800:hover.bg-black {
+    background-color: var(--accent) !important;
+}
+
+/* White backgrounds - stay white */
+.bg-white {
+    background-color: #ffffff !important;
+}
+
+/* Gray backgrounds - light gray shades */
+.bg-gray-50 {
+    background-color: #f9fafb !important;
+}
+.bg-gray-100 {
+    background-color: #f3f4f6 !important;
+}
+.bg-gray-900, .from-gray-90\.to-black {
+    background-color: #0b1410 !important;
+}
+.to-black {
+    background-color: #000000 !important;
+}
+
+/* Gray-800 backgrounds - green */
+.bg-gray-800 {
+    background-color: var(--accent) !important;
+    color: #ffffff !important;
+}
+
+/* Text colors - black scheme with green accents */
+.text-gray-900, .text-gray-800 {
+    color: #000000 !important;
+}
+.text-gray-700, .text-gray-600 {
+    color: #374151 !important;
+}
+.text-gray-500 {
+    color: #6b7280 !important;
+}
+.text-gray-400 {
+    color: #9ca3af !important;
+}
+
+/* Text white - stays white */
+.text-white {
+    color: #ffffff !important;
+}
+
+/* Accent text */
+.text-accent-500, .accent,
+.text-accent, .text-primary {
+    color: var(--accent) !important;
+}
+
+/* Hover states */
+.text-gray-700:hover\:text-gray-900:hover {
+    color: var(--accent) !important;
+}
+
+/* Borders */
+.border-gray-100, .border-gray-200 {
+    border-color: #e5e7eb !important;
+}
+.border-gray-300 {
+    border-color: #d1d5db !important;
+}
+
+/* Form inputs - white background with black text */
+input, textarea, select {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-color: #d1d5db !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #9ca3af !important;
+}
+
+.input, textarea, select option {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+/* WhatsApp / green buttons - keep green */
+.bg-green-500 {
+    background-color: #25d366 !important;
+    color: #ffffff !important;
+}
+.bg-green-500:hover {
+    background-color: var(--accent) !important;
+}
+.bg-green-500.text-white {
+    background-color: #25d366 !important;
+    color: #ffffff !important;
+}
+
+/* Available badge - green */
+.bg-green-100 {
+    background-color: var(--accent-soft) !important;
+}
+
+/* Light green icon circles */
+.bg-green-100 svg, .text-green-600 {
+    color: var(--accent) !important;
+}
+
+/* Mobile nav - black */
+#mobileNav {
+    background-color: #000000 !important;
+    border-color: var(--accent) !important;
+}
+
+/* Shadow colors - subtle gray */
+.shadow-sm {
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Gradient overlays on images */
+.bg-gradient-to-t {
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 50%, transparent 100%) !important;
+}
+
+/* Hero sections with dark backgrounds - ensure white text */
+section.bg-gradient-to-br[class*="from-gray-900"],
+[class*="from-gray-900"][class*="to-black"],
+section[class*="from-gray-900"] h1,
+section[class*="from-gray-900"] h2,
+section[class*="from-gray-900"] h3,
+section[class*="from-gray-900"] p,
+section[class*="from-gray-900"] span {
+    color: #ffffff !important;
+}
+
+/* Ensure text-white elements stay white */
+.text-white,
+.text-white *,
+[class*="text-white"] {
+    color: #ffffff !important;
+}
+
+/* Specific pages with background images - black text on hero sections */
+body.page-index section[class*="from-gray-900"] h1,
+body.page-index section[class*="from-gray-900"] h2,
+body.page-index section[class*="from-gray-900"] h3,
+body.page-index section[class*="from-gray-900"] p,
+body.page-sell-your-car section[class*="from-gray-900"] h1,
+body.page-sell-your-car section[class*="from-gray-900"] h2,
+body.page-sell-your-car section[class*="from-gray-900"] h3,
+body.page-sell-your-car section[class*="from-gray-900"] p {
+    color: #000000 !important;
+}
+
+/* Fix buttons in hero sections on index and sell-your-car pages - black text */
+body.page-index section[class*="from-gray-900"] a.bg-white,
+body.page-sell-your-car section[class*="from-gray-900"] a.bg-white {
+    color: #000000 !important;
+}
+
+/* Stars and icons - green */
+.text-yellow-400, svg.text-yellow-400 {
+    color: var(--accent) !important;
+    fill: var(--accent) !important;
+}
+.flex.text-yellow-400 svg path {
+    fill: var(--accent) !important;
+}
+.star-rating, .rating-stars svg,
+svg[fill="currentColor"] {
+    color: var(--accent) !important;
+    fill: var(--accent) !important;
+}
+
+/* Soft green message bar */
+.bg-blue-50, .bg-blue-100, .bg-green-100, .bg-purple-100, .bg-yellow-100, .bg-orange-100,
+.bg-red-100, .bg-indigo-100, .bg-teal-100 {
+    background-color: var(--accent-soft) !important;
+}
+.text-blue-900, .bg-blue-50 .text-blue-900 {
+    color: var(--accent-dark) !important;
+}
+.border-blue-100, .border-green-100, .border-purple-100, .border-yellow-100 {
+    border-color: #c6ecd0 !important;
+}
+
+/* Light green icon circles */
+.bg-red-100, .bg-red-100.rounded-full {
+    background-color: var(--accent-soft) !important;
+}
+.text-red-600, svg.text-red-600 {
+    color: var(--accent) !important;
+}
+
+/* Modal overlay - dark with opacity */
+.fixed.inset-0.z-50, .bg-black\/50 {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Modal content - white */
+.bg-white.max-w-2xl.shadow-xl.rounded-2xl {
+    background-color: #ffffff !important;
+}
+
+/* Footer - light gray */
+footer.bg-gray-50 {
+    background-color: #f9fafb !important;
+}
+
+/* Ensure modals overlay everything */
+.fixed.inset-0.z-\\[9999\\], .z-\\[10000\\], .z-\\[10001\\] {
+    z-index: 2147483647 !important;
+}
+
+/* Vehicle description and content containers - white */
+.bg-white\/95, .bg-white\/80.backdrop-blur-sm {
+    background-color: #ffffff !important;
+}
+
+/* Ensure all text within background containers is readable */
+.bg-white p, .bg-gray-50 p, [class*="bg-white"] p,
+.bg-white div, .bg-gray-50 div, [class*="bg-white"] div {
+    color: inherit !important;
+}
+
+/* Force override for text colors - black/dark gray */
+.text-gray-600, p.text-gray-600, div.text-gray-600, span.text-gray-600 {
+    color: #4b5563 !important;
+}
+
+/* Backdrop blur elements */
+.backdrop-blur-xl, .backdrop-blur-sm {
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+}
+
+/* Override any inline styles for text color */
+p, div, span, h1, h2, h3, h4, h5, h6 {
+    color: #000000 !important;
+}
+
+/* Finance modal - ensure it's on top */
+#financeModal {
+    position: fixed !important;
+    z-index: 2147483647 !important;
+}
+#financeModal > div {
+    position: relative !important;
+    z-index: 2147483648 !important;
+}
+
+/* Keep header black */
+header.bg-black,
+header.bg-black.border-b {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+/* Enquire Now button - white bg with black text */
+header button.bg-white,
+header button.bg-white.text-black {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+header button.bg-white:hover {
+    background-color: #f3f4f6 !important;
+}
+
+/* Primary buttons - green */
+button.bg-black, .bg-black {
+    background-color: var(--accent) !important;
+    color: #ffffff !important;
+}
+button.bg-black:hover, .bg-black:hover {
+    background-color: var(--accent-dark) !important;
+}
+
+/* Links - green */
+a {
+    color: var(--accent) !important;
+}
+a:hover {
+    color: var(--accent-dark) !important;
+}
+
+/* Status badges - green */
+.text-green-800, .text-green-600 {
+    color: var(--accent) !important;
+}
+
+/* Footer border */
+footer {
+}
+
+/* ============================================================
+   White header with green & black highlights (Brookroyd)
+   ============================================================ */
+body header,
+html body header,
+header.bg-black,
+header.bg-black.border-b,
+header.bg-white {
+    background-color: #ffffff !important;
+    color: #1a1a1a !important;
+    border-bottom: 2px solid var(--accent) !important;
+}
+
+/* Desktop nav links - black text, green on hover */
+header nav a,
+header nav a.text-white,
+header nav a.text-gray-700,
+header nav a[class*="text-gray"] {
+    color: #1a1a1a !important;
+}
+header nav a:hover {
+    color: var(--accent) !important;
+}
+
+/* Header label/helper text - black */
+header .text-gray-900,
+header .text-gray-800,
+header .text-gray-700,
+header .text-gray-600,
+header .text-gray-500,
+header [class*="text-gray"] {
+    color: #1a1a1a !important;
+}
+header button svg,
+header .text-gray-700 svg {
+    color: #1a1a1a !important;
+}
+
+/* Mobile bottom bar + dropdown menu - white */
+#mobileNav {
+    background-color: #ffffff !important;
+    border-color: #e5e7eb !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+#mobileNav a,
+#mobileNav button {
+    color: #1a1a1a !important;
+}
+#mobileNav a:hover,
+#mobileNav button:hover {
+    color: var(--accent) !important;
+}
+
+/* Enquire Now button - black, green hover */
+header button.bg-black,
+header button.bg-black.text-white {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+header button.bg-black:hover,
+header button.bg-black.text-white:hover {
+    background-color: var(--accent-dark) !important;
+    color: #ffffff !important;
+}
+
+/* Keep WhatsApp button green */
+header a.bg-green-500,
+header .bg-green-500 {
+    background-color: #25d366 !important;
+    color: #ffffff !important;
+}
+header a.bg-green-500:hover {
+    background-color: var(--accent) !important;
+}
+
+/* Mobile bar phone/email links - dark text */
+header [style*="1a1a1a"] {
+    color: #1a1a1a !important;
+}
