@@ -138,7 +138,7 @@
                 We work closely with a number of specialist finance providers so that we can offer options to suit your needs and circumstances. We are a credit broker, not a lender.
             </p>
             <p class="text-lg text-gray-600">
-                Get in touch to discuss your finance requirements and get a personalized quote.
+                Get in touch to discuss your finance requirements and get a personalised quote.
             </p>
         </div>
 
