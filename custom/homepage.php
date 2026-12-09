@@ -150,9 +150,9 @@
         </div>
 
         <div class="max-w-3xl mx-auto text-center mb-12">
-            <h2 class="text-2xl font-bold tracking-tight text-gray-900 mb-4">Expert Skoda &amp; Land Rover Servicing</h2>
+            <h2 class="text-2xl font-bold tracking-tight text-gray-900 mb-4">Expert Škoda, VW Group &amp; Land Rover Servicing</h2>
             <p class="text-lg text-gray-600 mb-4">
-                Our service department services, repairs and MOTs all makes of car. From our fully heated, three-bay workshop we look after Skodas, Land Rovers and more with genuine parts and advanced diagnostics.
+                Our service department services, repairs and MOTs all makes of car. From our fully heated, three-bay workshop we look after Škoda, VW Group and Land Rover vehicles, and more, with genuine parts and advanced diagnostics.
             </p>
             <div class="flex flex-col sm:flex-row gap-3 justify-center">
                 <a href="/vw-group-servicing" class="inline-flex items-center justify-center rounded-lg border border-gray-300 px-5 py-3 text-sm font-semibold text-gray-900 hover:border-green-700 hover:text-green-700 transition-colors">
