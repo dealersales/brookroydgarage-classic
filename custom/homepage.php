@@ -154,6 +154,14 @@
             <p class="text-lg text-gray-600 mb-4">
                 Our service department services, repairs and MOTs all makes of car. From our fully heated, three-bay workshop we look after Skodas, Land Rovers and more with genuine parts and advanced diagnostics.
             </p>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                <a href="/vw-group-servicing" class="inline-flex items-center justify-center rounded-lg border border-gray-300 px-5 py-3 text-sm font-semibold text-gray-900 hover:border-green-700 hover:text-green-700 transition-colors">
+                    Škoda &amp; VW Group servicing
+                </a>
+                <a href="/jlr-servicing" class="inline-flex items-center justify-center rounded-lg border border-gray-300 px-5 py-3 text-sm font-semibold text-gray-900 hover:border-green-700 hover:text-green-700 transition-colors">
+                    Jaguar &amp; Land Rover servicing
+                </a>
+            </div>
         </div>
 
         <div class="bg-gray-50 rounded-2xl p-8 md:p-12">
